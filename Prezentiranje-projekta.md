@@ -1,6 +1,6 @@
 PROGI PREZENTIRANJE; 
 
-Naša ideja je napraviti aplikaciju koja se zove ”HB” inicjali za healthy blogging (povezani sa Healthy Body, Healthy Balance, Healthy Boost…). Već smo izgenerirali sami logo aplikacije sa sloganom HB - Nourish & Thrive. Sama aplikacija je principa društvene mreže. Aplikacija se sastoji od korisnika takozvanik klijenata i partnera. 
+Naša ideja je napraviti aplikaciju koja se zove ”SportConnect”. Već smo izgenerirali sami logo aplikacije sa sloganom SC - Nourish & Thrive. Sama aplikacija je principa društvene mreže. Aplikacija se sastoji od korisnika takozvanih klijenata i partnera. 
 
 Aplikacija će izgledati tako da u prvoj stranici postoji dio "About" - gdje se može detaljnije vidjeti svrha aplikacije te će postojati naravno "Sign up" za nove korisnike i "Log in" za postojeće. Front end će se raditi u Reactu, backend u Springu, a dizajn u Figmi.
 Kada novi korisnik ulazi u sign up dio, to jest u kreiranje svog profila može birati opciju - partner/klijent. Sama podjela će jasno biti napravljena u bazi podataka PostGreSQL.
