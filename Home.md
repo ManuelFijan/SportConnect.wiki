@@ -3,7 +3,6 @@
 Grupa: TG12.3
 
 Tim: KAO NA README
-- **Group:**
 
 Nastavnik: Vlado Sruk
 
