@@ -4,8 +4,10 @@ AKTORI;
 - aktivni; korisnici (klijenti, partneri), admin 
 - pasivni; baza podataka
 
-FUNKCIJSKI ZAHTJEVI; 
 (Obrasci upotrebe)
+
+FUNKCIJSKI ZAHTJEVI; 
+
 
 * stvaranje profila/prijava
 * kreiranje i uređivanje objava
