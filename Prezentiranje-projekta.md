@@ -23,6 +23,7 @@ NEFUNKCIJSKI ZAHTJEVI;
 * autentifikacija plaćanja
 * prihvaćanje odredbi korištenja aplikacije 
 * provjera licence
+* sigurnost (OAuth 2.0)
 
 
 
