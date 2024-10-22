@@ -1,5 +1,24 @@
 PROGI PREZENTIRANJE; 
 
+AKTORI; 
+- aktivni; korisnici (klijenti, partneri), admin 
+- pasivni; baza podataka
+
+FUNKCIONALNI ZAHTJEVI; 
+(Obrasci upotrebe)
+* pristup informacija same aplikacije
+* stvaranje profila 
+* odabiranje ranga za plaćanje 
+* otkazivanje plaćanja
+* postavljanje sadržaja osobnog bloga
+* komunikacija sa ostalim korisnicima 
+* spremanje i označavanje drugih objava
+* uplate/isplate
+* adminsko brisanje sadržaja 
+* adminsko filtriranje rangova
+
+
+
 Naša ideja je napraviti aplikaciju koja se zove ”SportConnect”. Već smo izgenerirali sami logo aplikacije sa sloganom SC - Nourish & Thrive. Sama aplikacija je principa društvene mreže. Aplikacija se sastoji od korisnika takozvanih klijenata i partnera. 
 
 Aplikacija će izgledati tako da u prvoj stranici postoji dio "About" - gdje se može detaljnije vidjeti svrha aplikacije te će postojati naravno "Sign up" za nove korisnike i "Log in" za postojeće. Front end će se raditi u Reactu, backend u Springu, a dizajn u Figmi.
