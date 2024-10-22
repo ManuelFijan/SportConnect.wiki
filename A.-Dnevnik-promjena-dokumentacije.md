@@ -3,7 +3,7 @@
 | 0.1      | Napravljen predložak        | Manuel Fijan   | 21.10.2024  |
 | 0.2      | Napisan uvodni dio prezentacije i djelomičan popis funkcionalnih zapisa i aktora |  Klara Katić  | 18.10.2024 |
 | 0.3 | Napravljen prvotni logo, odbijen | Klara katić | 18.10.2024 |
-| 0.4      | Napravljene prve 3 stranice dizajna   |  Klara Katić   | 19.10.2024 |
+| 0.4      | Napravljene prve 3 stranice dizajna (Canva)  |  Klara Katić   | 19.10.2024 |
 | 0.5      | Timski sastanak - dovršavanje prezentacije  |  cijeli tim | 22.10.2024 |
 
 
