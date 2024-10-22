@@ -4,18 +4,24 @@ AKTORI;
 - aktivni; korisnici (klijenti, partneri), admin 
 - pasivni; baza podataka
 
-FUNKCIONALNI ZAHTJEVI; 
+FUNKCIJSKI ZAHTJEVI; 
 (Obrasci upotrebe)
+
+* stvaranje profila/prijava
+* kreiranje i uređivanje objava
+* spremanje i označavanje objava
 * pristup informacija same aplikacije
-* stvaranje profila 
-* odabiranje ranga za plaćanje 
-* otkazivanje plaćanja
-* postavljanje sadržaja osobnog bloga
+* odabiranje i otkazivanje ranga za plaćanje 
 * komunikacija sa ostalim korisnicima 
 * spremanje i označavanje drugih objava
-* uplate/isplate
+* uplate / isplate
 * adminsko brisanje sadržaja 
 * adminsko filtriranje rangova
+
+NEFUNKCIJSKI ZAHTJEVI; 
+* autentifikacija plaćanja
+* prihvaćanje odredbi korištenja aplikacije 
+* provjera licence
 
 
 
