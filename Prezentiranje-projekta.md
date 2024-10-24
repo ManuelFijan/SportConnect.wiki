@@ -8,16 +8,17 @@ AKTORI;
 FUNKCIJSKI ZAHTJEVI; 
 
 
-* stvaranje profila/prijava
-* kreiranje i uređivanje objava
-* spremanje i označavanje objava
-* pristup informacija same aplikacije
-* odabiranje i otkazivanje ranga za plaćanje 
-* komunikacija sa ostalim korisnicima 
-* spremanje i označavanje drugih objava
-* uplate / isplate
-* adminsko brisanje sadržaja 
-* adminsko filtriranje rangova
+* stvaranje profila/prijava -> korisnici 
+* kreiranje i uređivanje objava -> partneri
+* spremanje i označavanje objava -> korisnici (klijenti i partneri)
+* pristup informacija same aplikacije -> svi aktivni korisnici
+* odabiranje i otkazivanje ranga za plaćanje -> klijenti i partneri (brončanog i srebrnog ranga)
+* komunikacija sa ostalim korisnicima ->klijenti i partneri
+* spremanje i označavanje drugih objava -> klijenti i  partneri
+* uplate -> klijenti i partneri (brončanog i srebrnog ranga)
+* isplate -> partneri
+* adminsko brisanje sadržaja -> admin
+* adminsko filtriranje rangova -> admin
 
 NEFUNKCIJSKI ZAHTJEVI; 
 * autentifikacija plaćanja
