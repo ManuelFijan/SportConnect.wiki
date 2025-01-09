@@ -84,6 +84,20 @@ X. sastanak
 > * dogovor oko nastavka rada na projektu 
 >>* BOLJE: postavljeni ciljevi koje moramo dovršiti za drugu predaju 
 
+10. sastanak
+* Datum: 9. siječnja 2025.
+* Prisustvovali: V.Pijanec, L.Đuretić, L.Zuanović
+* Teme sastanka:
+> * pokazivanje funkcionalnosti napravljenih do sada demosu
+>>* BOLJE: napravljen vrlo veliki dio funkcionalnosti 
+
+11. sastanak
+* Datum: 9. siječnja 2025.
+* Prisustvovali: V.Pijanec, M.Fijan, L.Đuretić, L.Zuanović, V.Knežević, H.Ćerić 
+* Teme sastanka:
+> * dogovor oko završetka projekta 
+>>* BOLJE: predstavili smo što smo napravili tijekom praznika i raspodijelili posao koji je potreban za završetak projekta 
+
 # Plan rada 
 > Tablični/Gantt/Kanban prikaz
 > * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
