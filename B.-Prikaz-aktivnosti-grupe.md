@@ -96,7 +96,14 @@ X. sastanak
 * Prisustvovali: V.Pijanec, M.Fijan, L.Đuretić, L.Zuanović, V.Knežević, H.Ćerić 
 * Teme sastanka:
 > * dogovor oko završetka projekta 
->>* BOLJE: predstavili smo što smo napravili tijekom praznika i raspodijelili posao koji je potreban za završetak projekta 
+>>* BOLJE: predstavili smo što smo napravili tijekom praznika i raspodijelili posao koji je potreban za završetak projekta
+
+12. sastanak
+* Datum: 16. siječnja 2025.
+* Prisustvovali: V.Pijanec, M.Fijan, L.Đuretić, V.Knežević, K.Katić, H.Ćerić 
+* Teme sastanka:
+> * pokazivanje alfa verzije aplikacije
+>>* BOLJE: gotovo cijela aplikacija je već bila gotova 
 
 # Plan rada 
 > Tablični/Gantt/Kanban prikaz
