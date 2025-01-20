@@ -9,6 +9,8 @@
 | 0.7      | Ažuriran predložak prema novoj obavijesti        | Manuel Fijan   | 18.12.2024  |
 | 0.8      | Dodani novi sastanci        | Manuel Fijan   | 16.1.2025  |
 | 0.9      | Dodan dio testova komponenti        | Manuel Fijan   | 19.1.2025  |
+| 1.0      | Napravljen odjeljak puštanje u pogon        | Manuel Fijan, Luka Đuretić | 20.1.2025  |
+
 
 
 
