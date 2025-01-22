@@ -104,9 +104,9 @@ X. sastanak
 >>* BOLJE: gotovo cijela aplikacija je već bila gotova 
 
 # Plan rada 
-> Tablični/Gantt/Kanban prikaz
-> * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
-> * Uključuje akronime angažiranih članova tima TODO: primjer
+
+[kanban_gantogram.pdf](https://github.com/user-attachments/files/18505599/kanban_gantogram.pdf)
+Prikaz rada na projektu
 
 # Tablica aktivnosti 
 Kontinuirano osvježavanje
