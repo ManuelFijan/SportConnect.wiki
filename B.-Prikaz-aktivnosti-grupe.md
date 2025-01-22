@@ -1,4 +1,4 @@
-# Dnevnik sastajanja Kontinuirano osvježavanje
+````# Dnevnik sastajanja Kontinuirano osvježavanje
 
 X. sastanak
 * Datum: 17. listopada 2024.
@@ -116,30 +116,28 @@ Kontinuirano osvježavanje
 Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu komponentu, možete oblikovati tablicu ili ispisati za svaku osobu.
 
 | Aktivnost| Hana Ćerić | Luka Đuretić | Manuel Fijan | Klara Katić | Vid Knežević | Viktor Pijanec |Luka Zuanović |
-| Upravljanje projektom |----------------------------|-------------|-------------|
-| Opis projektnog zadatka |----------------------------|-------------|-------------|
-| Funkcionalni zahtjevi |----------------------------|-------------|-------------|
-| Opis pojedinih obrazaca |----------------------------|-------------|-------------|
-| Dijagram obrazaca |----------------------------|-------------|-------------|
-| Sekvencijski dijagrami |----------------------------|-------------|-------------|
-| Opis ostalih zahtjeva |----------------------------|-------------|-------------|
-| Arhitektura i dizajn sustava |----------------------------|-------------|-------------|
-| Baza podataka |----------------------------|-------------|-------------|
-| Dijagram razreda |----------------------------|-------------|-------------|
-| Dijagram stanja |----------------------------|-------------|-------------|
-| Dijagram aktivnosti |----------------------------|-------------|-------------|
-| Dijagram komponenti |----------------------------|-------------|-------------|
-| Korištene tehnologije i alati |----------------------------|-------------|-------------|
-| Ispitivanje programskog rješenja |----------------------------|-------------|-------------|
-| Dijagram razmještaja |----------------------------|-------------|-------------|
-| Upute za puštanje u pogon |----------------------------|-------------|-------------|
-| Dnevnik sastajanja |----------------------------|-------------|-------------|
-| Zaključak i budući rad |----------------------------|-------------|-------------|
-| Popis literature |----------------------------|-------------|-------------|
-| izrada početne stranice |----------------------------|-------------|-------------|
-| izrada baze podataka |----------------------------|-------------|-------------|
-| izrada prezentacije |----------------------------|-------------|-------------|
-
+| Upravljanje projektom | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Opis projektnog zadatka | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Funkcionalni zahtjevi| 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Opis pojedinih obrazaca | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Dijagram obrazaca | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Sekvencijski dijagrami | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Opis ostalih zahtjeva | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Arhitektura i dizajn sustava | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Baza podataka | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Dijagram razreda | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Dijagram stanja | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Dijagram aktivnosti | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Dijagram komponenti | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Korištene tehnologije i alati | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Ispitivanje programskog rješenja | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Dijagram razmještaja | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Upute za puštanje u pogon | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Dnevnik sastajanja | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Zaključak i budući rad | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Popis literature | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| izrada baze podataka | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| izrada prezentacije | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 
 # Dijagram pregleda promjena
