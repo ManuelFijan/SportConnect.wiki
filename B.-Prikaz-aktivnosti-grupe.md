@@ -115,7 +115,8 @@ Kontinuirano osvježavanje
 
 Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu komponentu, možete oblikovati tablicu ili ispisati za svaku osobu.
 
-| Aktivnost| Hana Ćerić | Luka Đuretić | Manuel Fijan | Klara Katić | Vid Knežević | Viktor Pijanec |Luka Zuanović |
+| Aktivnost| Hana Ćerić | Luka Đuretić | Manuel Fijan | Klara Katić | Vid Knežević | Viktor Pijanec | Luka Zuanović |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Upravljanje projektom | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Opis projektnog zadatka | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Funkcionalni zahtjevi| 0 | 0 | 0 | 0 | 0 | 0 | 0 |
