@@ -105,8 +105,7 @@ X. sastanak
 
 # Plan rada 
 
-[kanban_gantogram.pdf](https://github.com/user-attachments/files/18505599/kanban_gantogram.pdf)
-Prikaz rada na projektu
+>>ovdje gantogram Prikaz rada na projektu
 
 # Tablica aktivnosti 
 Kontinuirano osvježavanje
