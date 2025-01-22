@@ -1,4 +1,4 @@
-#Dnevnik sastajanja Kontinuirano osvježavanje
+# Dnevnik sastajanja Kontinuirano osvježavanje
 
 X. sastanak
 * Datum: 17. listopada 2024.
