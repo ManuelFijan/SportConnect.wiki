@@ -1,7 +1,5 @@
 #Dnevnik sastajanja Kontinuirano osvježavanje
 
-U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja/tjedni izvještaj aktivnosti prema predlošku. Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduženja s tjednih sastanaka.
-
 X. sastanak
 * Datum: 17. listopada 2024.
 * Prisustvovali: 
