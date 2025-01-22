@@ -105,7 +105,10 @@ X. sastanak
 
 # Plan rada 
 
->>ovdje gantogram Prikaz rada na projektu
+
+<img width="1351" alt="gantogram" src="https://github.com/user-attachments/assets/5bb7bd41-84c1-41d6-bc79-b6ca8ee28e4a" />
+
+Gantogram za prikaz rada na projektu
 
 # Tablica aktivnosti 
 Kontinuirano osvježavanje
