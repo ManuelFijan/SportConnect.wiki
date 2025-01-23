@@ -185,8 +185,8 @@ Rješenje: Uvedena je praksa redovitih sastanaka tima i korištenje Git grananja
 
 ### Tijekom projekta, tim je naučio:
 
-Implementirati slojevitu arhitekturu aplikacije (Model-Repository-Service-Controller).
-Upravljati bazama podataka i koristiti ORM alate poput Hibernate-a.
-Razvijati real-time funkcionalnosti i sigurne sustave za autentifikaciju.
-Raditi u timu koristeći alate za verzioniranje koda poput Git-a.
+* Implementirati slojevitu arhitekturu aplikacije (Model-Repository-Service-Controller).
+* Upravljati bazama podataka i koristiti ORM alate poput Hibernate-a.
+* Razvijati real-time funkcionalnosti i sigurne sustave za autentifikaciju.
+* Raditi u timu koristeći alate za verzioniranje koda poput Git-a.
 
