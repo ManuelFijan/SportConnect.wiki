@@ -122,7 +122,7 @@ Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
 
 | Aktivnost                            | Hana Ćerić | Luka Đuretić | Manuel Fijan | Klara Katić | Vid Knežević | Viktor Pijanec | Luka Zuanović |
 |--------------------------------------|------------|--------------|--------------|-------------|--------------|----------------|---------------|
-| Upravljanje projektom                | 0          | 0            | 0            | 0           | 0            | 0              | 0             |
+| Upravljanje projektom                | 0          | 0            | 0            | 0           | 0            | 0              | 5             |
 | Opis projektnog zadatka              | 0          | 0            | 0            | 1           | 0            | 0              | 0             |
 | Funkcionalni zahtjevi                | 0          | 0.5          | 0            | 1           | 0            | 0              | 0             |
 | Opis pojedinih obrazaca              | 0          | 0            | 0            | 0           | 0            | 0              | 0             |
@@ -144,13 +144,13 @@ Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
 | Popis literature                     | 0          | 0            | 0            | 0           | 0            | 0              | 0             |
 | Izrada baze podataka                 | 0          | 0            | 2            | 0           | 0            | 0              | 0             |
 | Izrada prezentacije                  | 0          | 0            | 0            | 1           | 0            | 0              | 0             |
-| Izrada komponenata na frontend-u     | 0          | 87           | 0            | 0           | 0            | 0              | 0             |
-| Responzivnost frontend-a             | 0          | 42           | 0            | 0           | 0            | 0              | 0             |
-| Povezivanje frontend-a i backend-a   | 0          | 39           | 2            | 0           | 0            | 0              | 0             |
-| Povezivanje sa vanjskim servisima    | 0          | 0            | 2            | 0           | 0            | 0              | 0             |
+| Izrada komponenata na frontend-u     | 0          | 87           | 0            | 0           | 0            | 0              | 45            |
+| Responzivnost frontend-a             | 0          | 42           | 0            | 0           | 0            | 0              | 30            |
+| Povezivanje frontend-a i backend-a   | 0          | 39           | 2            | 0           | 0            | 0              | 17            |
+| Povezivanje sa vanjskim servisima    | 0          | 0            | 2            | 0           | 0            | 0              | 5             |
 | Testiranje ispravnosti endpoint-a    | 0          | 0            | 4            | 0           | 0            | 0              | 0             |
 | Izrada modela, servisa i kontrolera  | 0          | 0            | 154          | 0           | 0            | 0              | 0             |
-| _**Ukupno sati**_                             | 0          | 168          | 180          | 0           | 0            | 0              | 0             |
+| _**Ukupno sati**_                    | 0          | 168          | 180          | 0           | 0            | 0              | 102           |
 
 
 # Dijagram pregleda promjena
