@@ -155,14 +155,38 @@ Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
 
 Dijagram cjelokupnog tima:
 <img width="773" alt="overall" src="https://github.com/user-attachments/assets/b3e9bd9a-ccc6-48d7-8800-07118f35d1c2" />
+<br/>
 Ostali dijagrami svakog pojedinaca;
-
 <img width="773" alt="4" src="https://github.com/user-attachments/assets/1d5605cd-ed1c-44c7-ac19-62dfa1921401" />
 <img width="775" alt="5" src="https://github.com/user-attachments/assets/d6ed5d23-49a4-40ef-a101-c7ac43233926" />
 
 Dijagram prikazuje distribuciju promjena u repozitoriju projekta tijekom razdoblja od 13+ tjedana. Svaki član tima doprinosio je različitim dijelovima projekta, a dijagram jasno pokazuje raspodjelu commitova i promjena. Ključne faze projekta (razvoj, testiranje) vidljive su kroz intenzivnije aktivnosti.
 
 # Kjučni izazovi i rješenja
-* Zaključno
-* Opis izazova: Glavni izazovi tijekom projekta (npr. kašnjenje u razvoju, tehnički problemi).
-* Rješenja: Način na koji su izazovi riješeni, kao i naučene lekcije koje su doprinijele napretku tima 
+
+Izrada projektnog zadatka trajala je približno 13 tjedana, tijekom kojih su članovi tima intenzivno radili na razvoju aplikacije. Ovaj period uključivao je planiranje, razvoj, testiranje i dokumentiranje.
+
+### Tijekom razvoja projekta, prepoznati su sljedeći tehnički izazovi:
+* Nedostatak iskustva s novim tehnologijama:
+
+Članovi tima nisu imali prethodnog iskustva s tehnologijama poput Reacta, Spring Boota, Stripe-a i Pusher-a.
+Rješenje: Korišteni su online resursi poput YouTube tutorijala, konzultacije s asistentima i kolegama te primjena umjetne inteligencije za generiranje rješenja. Praktičnim radom tim je postupno usvojio potrebne vještine.
+
+* Integracija real-time komunikacije (Pusher):
+
+Implementacija real-time značajki za chat sustav zahtijevala je razumijevanje WebSocket komunikacije i korištenje Pusher servisa.
+Rješenje: Dokumentacija Pusher-a proučavana je detaljno, a tim je testirao različite scenarije kako bi osigurao stabilnost i pouzdanost sustava.
+
+* Usklađivanje timskog rada:
+
+Rad na različitim modulima uzrokovao je povremene konflikte pri spajanju koda.
+Rješenje: Uvedena je praksa redovitih sastanaka tima i korištenje Git grananja kako bi se smanjile greške prilikom integracije koda.
+
+
+### Tijekom projekta, tim je naučio:
+
+Implementirati slojevitu arhitekturu aplikacije (Model-Repository-Service-Controller).
+Upravljati bazama podataka i koristiti ORM alate poput Hibernate-a.
+Razvijati real-time funkcionalnosti i sigurne sustave za autentifikaciju.
+Raditi u timu koristeći alate za verzioniranje koda poput Git-a.
+
