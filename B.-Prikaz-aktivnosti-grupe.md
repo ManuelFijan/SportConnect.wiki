@@ -124,9 +124,9 @@ Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
 |--------------------------|------------|--------------|--------------|-------------|--------------|----------------|---------------|
 | Upravljanje projektom    | 0          | 0            | 0            | 0           | 0            | 0              | 0             |
 | Opis projektnog zadatka  | 0          | 0            | 0            | 1           | 0            | 0              | 0             |
-| Funkcionalni zahtjevi    | 0          | 0            | 0            | 1           | 0            | 0              | 0             |
+| Funkcionalni zahtjevi    | 0          | 0.5            | 0            | 1           | 0            | 0              | 0             |
 | Opis pojedinih obrazaca  | 0          | 0            | 0            | 0           | 0            | 0              | 0             |
-| Dijagram obrazaca        | 0          | 0            | 0            | 3           | 0            | 0              | 0             |
+| Dijagram obrazaca        | 0          | 1            | 0            | 3           | 0            | 0              | 0             |
 | Sekvencijski dijagrami   | 0          | 0            | 0            | 3           | 0            | 0              | 0             |
 | Opis ostalih zahtjeva    | 0          | 0            | 0            | 1           | 0            | 0              | 0             |
 | Arhitektura i dizajn     | 0          | 0            | 2            | 8           | 0            | 0              | 0             |
@@ -138,15 +138,15 @@ Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
 | Tehnologije i alati      | 0          | 0            | 0            | 6           | 0            | 0              | 0             |
 | Ispitivanje programa     | 0          | 0            | 4            | 0           | 0            | 0              | 0             |
 | Dijagram razmještaja     | 0          | 0            | 0            | 3           | 0            | 0              | 0             |
-| Upute puštanja u pogon   | 0          | 0            | 3            | 0           | 0            | 0              | 0             |
+| Upute puštanja u pogon   | 0          | 1.5            | 3            | 0           | 0            | 0              | 0             |
 | Dnevnik sastajanja       | 0          | 0            | 1            | 0           | 0            | 0              | 0             |
 | Zaključak i budući rad   | 0          | 0            | 0            | 1           | 0            | 0              | 0             |
 | Popis literature         | 0          | 0            | 0            | 0           | 0            | 0              | 0             |
 | Izrada baze podataka     | 0          | 0            | 2            | 0           | 0            | 0              | 0             |
 | Izrada prezentacije      | 0          | 0            | 0            | 1           | 0            | 0              | 0             |
-| Izrada komponenata na frontend-u| 0          | 0            | 0            | 0           | 0            | 0              | 0             |
-| Responzivnost frontend-a| 0          | 0            | 0            | 0           | 0            | 0              | 0             |
-| Povezivanje frontend-a i backend-a| 0          | 0            | 2            | 0           | 0            | 0              | 0             |
+| Izrada komponenata na frontend-u| 0          | 87            | 0            | 0           | 0            | 0              | 0             |
+| Responzivnost frontend-a| 0          | 42           | 0            | 0           | 0            | 0              | 0             |
+| Povezivanje frontend-a i backend-a| 0          | 39            | 2            | 0           | 0            | 0              | 0             |
 | Povezivanje sa vanjskim servisima| 0          | 0            | 2            | 0           | 0            | 0              | 0             |
 | Testiranje ispravnosti endpoint-a| 0          | 0            | 4            | 0           | 0            | 0              | 0             |
 | Izrada modela, servisa i kontrolera| 0          | 0            | 160            | 0           | 0            | 0              | 0             |
