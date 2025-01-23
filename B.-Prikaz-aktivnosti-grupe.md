@@ -124,24 +124,24 @@ Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
 |--------------------------------------|------------|--------------|--------------|-------------|--------------|----------------|---------------|
 | Upravljanje projektom                | 0          | 0            | 0            | 0           | 0            | 0              | 5             |
 | Opis projektnog zadatka              | 0          | 0            | 0            | 1           | 0            | 0              | 0             |
-| Funkcionalni zahtjevi                | 0          | 0.5          | 0            | 1           | 0            | 0              | 0             |
-| Opis pojedinih obrazaca              | 0          | 0            | 0            | 0           | 0            | 0              | 0             |
+| Funkcionalni zahtjevi                | 1          | 0.5          | 0            | 1           | 0            | 0              | 0             |
+| Opis pojedinih obrazaca              | 10         | 0            | 0            | 0           | 0            | 0              | 0             |
 | Dijagram obrazaca                    | 0          | 1            | 0            | 3           | 0            | 0              | 0             |
 | Sekvencijski dijagrami               | 0          | 0            | 0            | 3           | 0            | 0              | 0             |
-| Opis ostalih zahtjeva                | 0          | 0            | 0            | 1           | 0            | 0              | 0             |
-| Arhitektura i dizajn                 | 0          | 0            | 2            | 8           | 0            | 0              | 0             |
-| Baza podataka                        | 0          | 0            | 6            | 0           | 0            | 0              | 0             |
+| Opis ostalih zahtjeva                | 4          | 0            | 0            | 1           | 0            | 0              | 0             |
+| Arhitektura i dizajn                 | 7          | 0            | 2            | 8           | 0            | 0              | 0             |
+| Baza podataka                        | 20         | 0            | 6            | 0           | 0            | 0              | 0             |
 | Dijagram razreda                     | 0          | 0            | 0            | 3           | 0            | 0              | 0             |
 | Dijagram stanja                      | 0          | 0            | 0            | 3           | 0            | 0              | 0             |
 | Dijagram aktivnosti                  | 0          | 0            | 0            | 3           | 0            | 0              | 0             |
 | Dijagram komponenti                  | 0          | 0            | 0            | 3           | 0            | 0              | 0             |
-| Tehnologije i alati                  | 0          | 0            | 0            | 6           | 0            | 0              | 0             |
-| Ispitivanje programa                 | 0          | 0            | 4            | 0           | 0            | 0              | 0             |
+| Tehnologije i alati                  | 3          | 0            | 0            | 6           | 0            | 0              | 0             |
+| Ispitivanje programa                 | 12         | 0            | 4            | 0           | 0            | 0              | 0             |
 | Dijagram razmještaja                 | 0          | 0            | 0            | 3           | 0            | 0              | 0             |
-| Upute puštanja u pogon               | 0          | 1.5          | 3            | 0           | 0            | 0              | 0             |
+| Upute puštanja u pogon               | 0.5        | 1.5          | 3            | 0           | 0            | 0              | 0             |
 | Dnevnik sastajanja                   | 0          | 0            | 1            | 0           | 0            | 0              | 0             |
 | Zaključak i budući rad               | 0          | 0            | 0            | 1           | 0            | 0              | 0             |
-| Popis literature                     | 0          | 0            | 0            | 0           | 0            | 0              | 0             |
+| Popis literature                     | 0.5        | 0            | 0            | 0           | 0            | 0              | 0             |
 | Izrada baze podataka                 | 0          | 0            | 2            | 0           | 0            | 0              | 0             |
 | Izrada prezentacije                  | 0          | 0            | 0            | 1           | 0            | 0              | 0             |
 | Izrada komponenata na frontend-u     | 0          | 87           | 0            | 0           | 0            | 0              | 97            |
