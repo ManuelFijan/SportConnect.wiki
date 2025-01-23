@@ -145,6 +145,9 @@ Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
 | Popis literature         | 0          | 0            | 0            | 0           | 0            | 0              | 0             |
 | Izrada baze podataka     | 0          | 0            | 0            | 0           | 0            | 0              | 0             |
 | Izrada prezentacije      | 0          | 0            | 0            | 0           | 0            | 0              | 0             |
+| Izrada komponenata na frontend-u| 0          | 0            | 0            | 0           | 0            | 0              | 0             |
+| Responzivnost frontend-a| 0          | 0            | 0            | 0           | 0            | 0              | 0             |
+| Povezivanje frontend-a i backend-a| 0          | 0            | 0            | 0           | 0            | 0              | 0             |
 
 
 
