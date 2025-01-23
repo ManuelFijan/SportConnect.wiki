@@ -150,7 +150,7 @@ Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
 | Povezivanje sa vanjskim servisima    | 0          | 0            | 2            | 0           | 0            | 0              | 0             |
 | Testiranje ispravnosti endpoint-a    | 0          | 0            | 4            | 0           | 0            | 0              | 0             |
 | Izrada modela, servisa i kontrolera  | 0          | 0            | 154          | 0           | 0            | 0              | 0             |
-| **_**Ukupno **_**                              | 0          | 168          | 180          | 0           | 0            | 0              | 0             |
+| _**Ukupno**_                             | 0          | 168          | 180          | 0           | 0            | 0              | 0             |
 
 
 # Dijagram pregleda promjena
