@@ -144,13 +144,13 @@ Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
 | Popis literature                     | 0.5        | 0            | 0            | 0           | 0            | 0              | 0             |
 | Izrada baze podataka                 | 0          | 0            | 2            | 0           | 0            | 1              | 0             |
 | Izrada prezentacije                  | 0          | 0            | 0            | 3           | 0            | 0              | 0             |
-| Izrada komponenata na frontend-u     | 0          | 87           | 0            | 0           | 0            | 1              | 97            |
-| Responzivnost frontend-a             | 0          | 42           | 0            | 0           | 0            | 0              | 55            |
-| Povezivanje frontend-a i backend-a   | 0          | 39           | 2            | 0           | 0            | 4              | 45            |
+| Izrada komponenata na frontend-u     | 0          | 87           | 0            | 0           | 82            | 1              | 97            |
+| Responzivnost frontend-a             | 0          | 42           | 0            | 0           | 18            | 0              | 55            |
+| Povezivanje frontend-a i backend-a   | 0          | 39           | 2            | 0           | 40            | 4              | 45            |
 | Povezivanje sa vanjskim servisima    | 0          | 0            | 2            | 0           | 0            | 5              | 5             |
 | Testiranje ispravnosti endpoint-a    | 0          | 0            | 4            | 0           | 0            | 5              | 0             |
 | Izrada modela, servisa i kontrolera  | 0          | 0            | 154          | 0           | 0            | 121              | 0             |
-| _**Ukupno sati**_                    | 58         | 168          | 180          | 57           | 0            | 142              | 207           |
+| _**Ukupno sati**_                    | 58         | 168          | 180          | 57           | 140            | 142              | 207           |
 
 
 # Dijagram pregleda promjena
