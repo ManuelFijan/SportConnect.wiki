@@ -103,6 +103,12 @@ X. sastanak
 > * pokazivanje alfa verzije aplikacije
 >>* BOLJE: gotovo cijela aplikacija je već bila gotova 
 
+13. sastanak
+* Datum: 23. siječnja 2025.
+* Prisustvovali: V.Pijanec, M.Fijan, L.Đuretić, L.Zuanović, K.Katić, H.Ćerić 
+* Teme sastanka:
+> * završna pitanja o dovršavanju projekta 
+
 # Plan rada 
 
 
