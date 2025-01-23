@@ -149,8 +149,8 @@ Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
 | Povezivanje frontend-a i backend-a   | 0          | 39           | 2            | 0           | 0            | 4              | 45            |
 | Povezivanje sa vanjskim servisima    | 0          | 0            | 2            | 0           | 0            | 5              | 5             |
 | Testiranje ispravnosti endpoint-a    | 0          | 0            | 4            | 0           | 0            | 5              | 0             |
-| Izrada modela, servisa i kontrolera  | 0          | 0            | 154          | 0           | 0            | 120              | 0             |
-| _**Ukupno sati**_                    | 58         | 168          | 180          | 57           | 0            | 141              | 207           |
+| Izrada modela, servisa i kontrolera  | 0          | 0            | 154          | 0           | 0            | 121              | 0             |
+| _**Ukupno sati**_                    | 58         | 168          | 180          | 57           | 0            | 142              | 207           |
 
 
 # Dijagram pregleda promjena
