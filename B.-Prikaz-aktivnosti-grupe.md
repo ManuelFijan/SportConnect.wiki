@@ -148,7 +148,8 @@ Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
 | Izrada komponenata na frontend-u| 0          | 0            | 0            | 0           | 0            | 0              | 0             |
 | Responzivnost frontend-a| 0          | 0            | 0            | 0           | 0            | 0              | 0             |
 | Povezivanje frontend-a i backend-a| 0          | 0            | 0            | 0           | 0            | 0              | 0             |
-
+| Povezivanje sa vanjskim servisima| 0          | 0            | 0            | 0           | 0            | 0              | 0             |
+| Testiranje ispravnosti endpoint-a| 0          | 0            | 0            | 0           | 0            | 0              | 0             |
 
 
 # Dijagram pregleda promjena
