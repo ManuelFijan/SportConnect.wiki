@@ -153,7 +153,14 @@ Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
 
 # Dijagram pregleda promjena
 
-Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom na stavku Contributors.
+Dijagram cjelokupnog tima:
+<img width="773" alt="overall" src="https://github.com/user-attachments/assets/b3e9bd9a-ccc6-48d7-8800-07118f35d1c2" />
+Ostali dijagrami svakog pojedinaca;
+
+<img width="773" alt="4" src="https://github.com/user-attachments/assets/1d5605cd-ed1c-44c7-ac19-62dfa1921401" />
+<img width="775" alt="5" src="https://github.com/user-attachments/assets/d6ed5d23-49a4-40ef-a101-c7ac43233926" />
+
+Dijagram prikazuje distribuciju promjena u repozitoriju projekta tijekom razdoblja od 13+ tjedana. Svaki član tima doprinosio je različitim dijelovima projekta, a dijagram jasno pokazuje raspodjelu commitova i promjena. Ključne faze projekta (razvoj, testiranje) vidljive su kroz intenzivnije aktivnosti.
 
 # Kjučni izazovi i rješenja
 * Zaključno
