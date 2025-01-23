@@ -129,13 +129,13 @@ Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
 | Dijagram obrazaca        | 0          | 0            | 0            | 3           | 0            | 0              | 0             |
 | Sekvencijski dijagrami   | 0          | 0            | 0            | 3           | 0            | 0              | 0             |
 | Opis ostalih zahtjeva    | 0          | 0            | 0            | 1           | 0            | 0              | 0             |
-| Arhitektura i dizajn     | 0          | 0            | 2            | 0           | 0            | 0              | 0             |
+| Arhitektura i dizajn     | 0          | 0            | 2            | 8           | 0            | 0              | 0             |
 | Baza podataka            | 0          | 0            | 6            | 0           | 0            | 0              | 0             |
 | Dijagram razreda         | 0          | 0            | 0            | 3           | 0            | 0              | 0             |
 | Dijagram stanja          | 0          | 0            | 0            | 3           | 0            | 0              | 0             |
 | Dijagram aktivnosti      | 0          | 0            | 0            | 3           | 0            | 0              | 0             |
 | Dijagram komponenti      | 0          | 0            | 0            | 3           | 0            | 0              | 0             |
-| Tehnologije i alati      | 0          | 0            | 0            | 0           | 0            | 0              | 0             |
+| Tehnologije i alati      | 0          | 0            | 0            | 6           | 0            | 0              | 0             |
 | Ispitivanje programa     | 0          | 0            | 4            | 0           | 0            | 0              | 0             |
 | Dijagram razmještaja     | 0          | 0            | 0            | 3           | 0            | 0              | 0             |
 | Upute puštanja u pogon   | 0          | 0            | 3            | 0           | 0            | 0              | 0             |
@@ -152,7 +152,6 @@ Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
 | Izrada modela, servisa i kontrolera| 0          | 0            | 160            | 0           | 0            | 0              | 0             |
 
 # Dijagram pregleda promjena
-dio 2. revizije
 
 Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom na stavku Contributors.
 
