@@ -137,7 +137,7 @@ Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
 | Dijagram komponenti      | 0          | 0            | 0            | 3           | 0            | 0              | 0             |
 | Tehnologije i alati      | 0          | 0            | 0            | 0           | 0            | 0              | 0             |
 | Ispitivanje programa     | 0          | 0            | 4            | 0           | 0            | 0              | 0             |
-| Dijagram razmještaja     | 0          | 0            | 0            | 0           | 0            | 0              | 0             |
+| Dijagram razmještaja     | 0          | 0            | 0            | 3           | 0            | 0              | 0             |
 | Upute puštanja u pogon   | 0          | 0            | 3            | 0           | 0            | 0              | 0             |
 | Dnevnik sastajanja       | 0          | 0            | 1            | 0           | 0            | 0              | 0             |
 | Zaključak i budući rad   | 0          | 0            | 0            | 1           | 0            | 0              | 0             |
