@@ -38,5 +38,3 @@ Sami admini kontroliraju cijelu aplikaciju koristeći sve od navedenih tehnologi
 
 S ovom aplikacijom potičemo razmjenjivanje znanja među ljudima sličnih rangova, ali još bitnije stvaramo pristupačniju zajednicu za ljude koji žele stvoriti zdrave navike pomoću inspiracija, savjeta i umrežavanja.
 
-![sportconnect](https://github.com/user-attachments/assets/f18d4bcd-378e-4d7c-8abb-02e7c8d7cf44)
-![Diagram 1 (1)](https://github.com/user-attachments/assets/342a8445-c720-4bea-8ab9-88bd32b05b41)
