@@ -164,20 +164,20 @@ Ostali dijagrami svakog pojedinaca;
 
 Dijagram prikazuje distribuciju promjena u repozitoriju projekta tijekom razdoblja od 13+ tjedana. Svaki član tima doprinosio je različitim dijelovima projekta, a dijagram jasno pokazuje raspodjelu commitova i promjena. Ključne faze projekta (razvoj, testiranje) vidljive su kroz intenzivnije aktivnosti.
 
-# Kjučni izazovi i rješenja
+# Ključni izazovi i rješenja
 
 Izrada projektnog zadatka trajala je približno 13 tjedana, tijekom kojih su članovi tima intenzivno radili na razvoju aplikacije. Ovaj period uključivao je planiranje, razvoj, testiranje i dokumentiranje.
 
 ### Tijekom razvoja projekta, prepoznati su sljedeći tehnički izazovi:
 * Nedostatak iskustva s novim tehnologijama:
 
-Članovi tima nisu imali prethodnog iskustva s tehnologijama poput Reacta, Spring Boota, Stripe-a i Pusher-a.
+Članovi tima nisu imali prethodnog iskustva s tehnologijama poput Reacta, Spring Boota, Stripea i Pushera.
 Rješenje: Korišteni su online resursi poput YouTube tutorijala, konzultacije s asistentima i kolegama te primjena umjetne inteligencije za generiranje rješenja. Praktičnim radom tim je postupno usvojio potrebne vještine.
 
 * Integracija real-time komunikacije (Pusher):
 
 Implementacija real-time značajki za chat sustav zahtijevala je razumijevanje WebSocket komunikacije i korištenje Pusher servisa.
-Rješenje: Dokumentacija Pusher-a proučavana je detaljno, a tim je testirao različite scenarije kako bi osigurao stabilnost i pouzdanost sustava.
+Rješenje: Dokumentacija Pushera proučavana je detaljno, a tim je testirao različite scenarije kako bi osigurao stabilnost i pouzdanost sustava.
 
 * Usklađivanje timskog rada:
 
@@ -188,7 +188,7 @@ Rješenje: Uvedena je praksa redovitih sastanaka tima i korištenje Git grananja
 ### Tijekom projekta, tim je naučio:
 
 * Implementirati slojevitu arhitekturu aplikacije (Model-Repository-Service-Controller).
-* Upravljati bazama podataka i koristiti ORM alate poput Hibernate-a.
+* Upravljati bazama podataka i koristiti ORM alate poput Hibernatea.
 * Razvijati real-time funkcionalnosti i sigurne sustave za autentifikaciju.
 * Raditi u timu koristeći alate za verzioniranje koda poput Git-a.
 
