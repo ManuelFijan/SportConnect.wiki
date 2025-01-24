@@ -8,7 +8,7 @@
 | Ime člana | Područje rada | 
 |----------|----------|
 | Klara Katić | Dizajn, baza podataka, frontend | 
-| Hana Čerić | Baza podataka, backend | 
+| Hana Ćerić | Baza podataka, backend | 
 | Vid Knežević | Frontend | 
 | Luka Zuanović | Frontend | 
 | Luka Đuretić | Frontend, backend | 
